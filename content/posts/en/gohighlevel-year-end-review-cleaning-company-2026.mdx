@@ -1,0 +1,154 @@
+---
+title: "GoHighLevel for Cleaning Companies: Year-End Review"
+description: "Learn how to use GoHighLevel to review your cleaning business and set it up for growth in 2027. Step-by-step tutorial for US cleaning company owners."
+date: "2026-11-30"
+category: "GoHighLevel"
+slug: "gohighlevel-year-end-review-cleaning-company-2026"
+lang: "en"
+keywords: ["GoHighLevel cleaning company", "CRM cleaning business USA", "cleaning business automation", "year-end review cleaning", "GoHighLevel 2027"]
+readTime: "9 min"
+author: "Vida Digital Solutions"
+---
+
+If you own a cleaning company in the US and want to know whether your business is ready to grow in 2027, GoHighLevel has exactly the reports and tools you need to do that review in under an hour. In this tutorial, we'll walk step by step through every area of the system — pipeline, automations, reviews, and scheduling — so you can head into January with complete clarity on what worked, what needs to change, and where the money is that you're still leaving on the table.
+
+## Key Takeaways
+
+- GoHighLevel centralizes client data, appointments, automations, and reviews in one place — everything you need to review your year.
+- A thorough year-end review identifies clients who've gone quiet and automates re-engagement before January.
+- Inactive or broken automations are the number one reason leads come in and don't close — the system shows you exactly which ones have issues.
+- Stalled Google reviews are costing you new clients; GHL has tools to send bulk review requests and get things moving again.
+- Vida Digital Solutions sets up this entire process for cleaning companies in the US — from scratch or by optimizing what you already have.
+
+## Step 1 — Open the Reporting Dashboard and Look at Your Year in Numbers
+
+The first step of your review is straightforward: pull up the data. In GoHighLevel, go to the left-side menu and click **"Reporting"**. You'll see a screen with tabs: *Appointments*, *Calls*, *Conversations*, and *Attribution*.
+
+**What you'll see on screen:** A dashboard with bar charts showing appointment volume by month, the number of calls received, and lead sources (Google, website form, referrals, etc.).
+
+What you want to find out at this stage:
+
+- Which months had the most appointments? (reveals seasonality patterns)
+- Where did most of your new clients come from?
+- How many calls went unanswered?
+
+**Pro tip:** If you see a high number of missed calls, that's a sign your missed-call text-back automation isn't active or is broken. We'll fix that in Step 3. Industry data shows that up to 78% of clients book with the first company that responds — every missed call is a cleaning job that went to your competitor.
+
+## Step 2 — Review Your Pipeline and Find the Forgotten Leads
+
+After the big-picture numbers, head over to **CRM → Pipelines**. If you don't have a pipeline set up for your cleaning company yet, [see how to build one from scratch here](/blog/how-to-create-sales-pipeline-gohighlevel).
+
+**What you'll see on screen:** A Kanban board with columns like *New Lead*, *Quote Sent*, *Waiting on Response*, *Closed*, and *Lost*. Each card represents a potential client.
+
+What to do during this review:
+
+1. **Filter by date:** Click "Filter" and select the range from January 1st to today.
+2. **Sort by "Last Activity":** Cards with the least recent activity appear first. These are your forgotten leads.
+3. **Identify contacts stuck in "Quote Sent":** These are people who asked for a price and never booked. They're gold — most just need a follow-up.
+4. **Move lost leads to the correct column:** Keeping your pipeline clean is essential for your 2027 reports to actually mean something.
+
+**Immediate action:** For every lead that's been sitting in "Quote Sent" for more than 30 days, create a follow-up task. Click the card, hit "Add Task", set the date for this week, and write out the message you're going to send. In Step 4, you'll automate this.
+
+## Step 3 — Audit Your Automations and Fix the Broken Ones
+
+This is the most important step in the tutorial. Go to **Automation → Workflows**. You'll see a list of every workflow you have configured.
+
+**What you'll see on screen:** A list showing each workflow's name, status (Published / Draft), how many contacts have entered the flow, and the completion rate.
+
+What to check for each automation:
+
+| Automation | What to Check | Red Flag |
+|---|---|---|
+| Missed-call text-back | Is it published? | Status shows "Draft" or 0 triggers |
+| Post-quote follow-up | Is it firing? | Open rate below 20% |
+| Review request | Is it active for recent clients? | Fewer than 1 new review per month |
+| Inactive client reactivation | Does it exist? | If not, create it now |
+| Appointment confirmation | Does it send both SMS and email? | Frequent no-shows or cancellations |
+
+To check whether a workflow is actually running, click into it and open the **"History"** tab. You'll see every contact that has gone through the flow and exactly which step they're on. If a lot of contacts are stuck at the same step, there's an error at that specific point.
+
+**Pro tip:** The missed-call text-back automation is the most critical one for cleaning companies. It's what sends an automatic SMS when you can't answer a call because you're inside a client's home cleaning. If it's not active, you're losing clients every single week. To learn how to build out complete automations in GHL, [check out the Workflow Builder guide](/blog/gohighlevel-workflow-builder-complete-guide-2026).
+
+## Step 4 — Build Your Client Reactivation Workflow
+
+Now that you know which clients have gone quiet, let's build a workflow to bring them back before the end of the year. Clients who booked a cleaning in 2026 and haven't come back are your warmest leads — they already trust you.
+
+**Step-by-step to create the reactivation workflow:**
+
+1. Go to **Automation → Workflows → + Create Workflow**
+2. Choose "Start from Scratch"
+3. For the trigger, select **"Contact Tag"** and set the tag to `inactive-client-2026` (you'll apply this tag manually in Step 5)
+4. Add the action **"Send SMS"** with a message like:
+   > *"Hi [First Name]! This is [your name] from [your company name]. We haven't cleaned for you in a while and wanted to reach out — we have openings before the holidays and would love to come back. Want to book a session? Reply YES and we'll send you the details!"*
+5. Add a **Wait** of 3 days
+6. If no response, add **"Send Email"** with a subject line like *"We saved a spot for you before the holidays 🎄"*
+7. Add a **Wait** of 2 days
+8. If still no response, add **"Create Task"** so you can follow up with a personal call
+9. Click **Publish**
+
+**What you'll see on screen:** A visual flow with each step connected by arrows, showing the path each contact will follow. The side panel shows the settings for each individual action.
+
+## Step 5 — Apply the Tags and Launch the Reactivation Campaign
+
+Now that your workflow is built, you need to identify who's going into it.
+
+1. Go to **Contacts → Smart Lists**
+2. Click **+ New Smart List**
+3. Set the filters:
+   - *Last Appointment:* more than 60 days ago
+   - *Tags:* does not contain `active-client`
+   - *Contact Type:* Customer
+4. Save it as *"Inactive Clients 2026"*
+5. Select all contacts in the list (checkbox at the top)
+6. Click **"Bulk Actions → Add Tag"** and add the tag `inactive-client-2026`
+7. The workflow you built in Step 4 will automatically trigger for all of them
+
+**What you'll see on screen:** A filtered list of every contact that matches your criteria, with checkboxes to the left of each name. After applying the tag, a green confirmation bar confirms the action is complete.
+
+A well-executed reactivation campaign typically wins back between 15% and 25% of inactive clients — without spending a single dollar on ads.
+
+## Step 6 — Review Your Reputation and Schedule Review Requests for January
+
+The last step of the year-end review is the simplest one — and the most overlooked: taking a hard look at your online reputation.
+
+In GoHighLevel, go to **Reputation → Overview**. You'll see your total review count, average rating, and which platforms are connected (Google is the most important one for cleaning companies in the US).
+
+**Reputation checklist to close out the year:**
+
+- [ ] Do you have at least 10 Google reviews? (below that, you're losing to competitors with more social proof)
+- [ ] Is your average rating above 4.7?
+- [ ] Have you responded to every review, including the negative ones?
+- [ ] Is your review request automation active for new clients?
+
+If review requests aren't automated yet, go to **Automation → Workflows** and create a simple flow: when an appointment status changes to "Completed", wait 2 hours, then send an SMS asking for a review with the direct link to your Google Business Profile.
+
+Businesses with more than 20 Google reviews receive an average of 3x more clicks on Google Maps than those with fewer than 10. This is the cheapest investment you can make before January.
+
+If your Google Business Profile isn't fully optimized yet, [Vida Digital Solutions](/cleaning) handles that as part of a complete package for cleaning companies — including your website and brand identity.
+
+## Frequently Asked Questions
+
+**Q: How long does this full review take in GoHighLevel?**
+**A:** If you already have GoHighLevel set up with your year's data, the complete 6-step review takes between 45 minutes and 2 hours, depending on the size of your client base. The most time-consuming part is cleaning up the pipeline (Step 2). If you need help, Vida Digital Solutions can walk through this audit with you.
+
+**Q: Do I need any technical experience to build the workflows described here?**
+**A:** Not at all. GoHighLevel was designed for business owners, not developers. Every step in this tutorial uses clicks and visual menus — no code required. If you get stuck, GHL's support team offers live chat in English and Spanish, available 24/7.
+
+**Q: My cleaning business is small — just me and one other person. Is GoHighLevel worth it?**
+**A:** Yes, especially if you're in growth mode. GHL replaces multiple tools at once — scheduling, SMS, email, CRM, and reviews — with a single system. For cleaning companies with 1 to 10 people in the US, results typically show up within the first few weeks through the missed-call text-back and quote follow-up automations. See how other cleaning businesses use a CRM to close clients automatically [in this article](/blog/how-cleaning-company-closed-clients-automatically-crm).
+
+**Q: Can I use GoHighLevel to serve both English- and Spanish-speaking clients?**
+**A:** Absolutely. The GoHighLevel dashboard is in English, but every message you send to clients — SMS, email, WhatsApp — can be written in any language. Many cleaning companies in the US serve clients in multiple languages using the same workflow, with messages adapted by a language tag on the contact.
+
+**Q: What happens if I skip this review before January?**
+**A:** January is historically the slowest month for cleaning companies in the US — households cut back on services after holiday spending. Without a reactivated client base and working automations, you'll start 2027 depending entirely on new referrals and cold quotes. The year-end review is exactly what separates business owners who grow from those who stay stuck at the same level year after year.
+
+## Conclusion
+
+Doing your year-end review in GoHighLevel isn't about dwelling on the past — it's about using the data from what already happened to make sure January 2027 kicks off with a full schedule, working automations, and inactive clients being re-engaged automatically. The 6 steps in this tutorial cover the most critical areas: reporting, pipeline, automations, reactivation, tags, and reviews. If you put all of this into action this week, your cleaning company will enter 2027 with a real competitive edge over everyone else who spent December on autopilot.
+
+Ready to implement this in your business? [Talk to Vida Digital Solutions on WhatsApp](https://wa.me/14382985740)
+
+---
+
+**Do you own a cleaning company in the US?** We build your brand, a Google- and AI-optimized website, and your Google Business Profile — a complete package with flexible payment options. [Explore our packages for cleaning companies →](/cleaning)
